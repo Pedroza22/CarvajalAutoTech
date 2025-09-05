@@ -1,0 +1,11 @@
+# Configuración de Flutter para evitar problemas con Git
+flutter:
+  disable_git: true
+  offline_mode: false
+  enable_web: false
+  enable_desktop: false
+  enable_macos: false
+  enable_linux: false
+  enable_windows: false
+  enable_android: true
+  enable_ios: false

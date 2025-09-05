@@ -1,0 +1,21 @@
+# Carpeta de fuentes para CarvajalAutoTech
+# Aquí debes colocar las fuentes Poppins en formato TTF
+
+# Fuentes requeridas:
+# - Poppins-Regular.ttf (peso 400)
+# - Poppins-Medium.ttf (peso 500)
+# - Poppins-SemiBold.ttf (peso 600)
+# - Poppins-Bold.ttf (peso 700)
+
+# Puedes descargar las fuentes Poppins desde:
+# https://fonts.google.com/specimen/Poppins
+# https://github.com/google/fonts/tree/main/ofl/poppins
+
+# Instrucciones:
+# 1. Descarga las fuentes Poppins desde Google Fonts
+# 2. Coloca los archivos .ttf en esta carpeta
+# 3. Asegúrate de que los nombres coincidan exactamente
+# 4. Las fuentes ya están configuradas en pubspec.yaml
+
+# Nota: Las fuentes son necesarias para que la aplicación funcione correctamente
+# ya que están referenciadas en el tema de la aplicación.

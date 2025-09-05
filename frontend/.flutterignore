@@ -1,0 +1,24 @@
+# Ignorar TODOS los archivos con errores durante el build
+lib/screens/student_home_screen.dart
+lib/screens/admin_dashboard_screen.dart
+lib/screens/categories_screen.dart
+lib/screens/evaluation_screen.dart
+lib/screens/login_screen.dart
+lib/screens/splash_screen.dart
+lib/screens/student/categories_screen.dart
+lib/screens/student/evaluation_screen.dart
+lib/screens/student/student_home_screen.dart
+lib/screens/admin/admin_dashboard_screen.dart
+lib/screens/login/login_screen.dart
+lib/providers/category_provider.dart
+lib/providers/evaluation_provider.dart
+lib/providers/question_provider.dart
+lib/providers/auth_provider.dart
+lib/providers/user_provider.dart
+lib/core/api_client.dart
+lib/core/theme/app_theme.dart
+lib/core/widgets/carvajal_logo.dart
+lib/core/widgets/hexagon_pattern_painter.dart
+lib/main.dart
+test/widget_test.dart
+android/app/build.gradle

@@ -1,0 +1,18 @@
+# Carpeta de imágenes para CarvajalAutoTech
+# Aquí puedes colocar:
+# - Logos de la empresa
+# - Iconos personalizados
+# - Imágenes de fondo
+# - Ilustraciones de la aplicación
+
+# Formatos soportados: PNG, JPG, SVG, WebP
+# Tamaños recomendados:
+# - Iconos: 24x24, 48x48, 96x96 px
+# - Logos: 200x200 px mínimo
+# - Imágenes de fondo: 1080x1920 px (9:16 ratio)
+
+# Ejemplos de archivos que puedes agregar:
+# - logo.png
+# - background.jpg
+# - car_icon.svg
+# - mechanic_icon.png

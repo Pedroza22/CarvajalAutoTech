@@ -1,0 +1,20 @@
+# Carpeta de iconos para CarvajalAutoTech
+# Aquí puedes colocar:
+# - Iconos SVG personalizados
+# - Iconos PNG para casos especiales
+# - Iconos de la marca
+
+# Formatos soportados: SVG (recomendado), PNG
+# Tamaños recomendados: 24x24, 48x48 px
+
+# Ejemplos de iconos que puedes agregar:
+# - car_icon.svg
+# - wrench_icon.svg
+# - engine_icon.svg
+# - dashboard_icon.svg
+# - settings_icon.svg
+# - user_icon.svg
+# - category_icon.svg
+# - question_icon.svg
+# - evaluation_icon.svg
+# - result_icon.svg
