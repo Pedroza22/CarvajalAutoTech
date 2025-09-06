@@ -155,6 +155,49 @@ class EvaluationViewSet(viewsets.ModelViewSet):
         
         return Response(category_stats)
 
+    @action(detail=False, methods=['get'], permission_classes=[permissions.IsAuthenticated])
+    def recommendations(self, request):
+        """Get personalized recommendations and weak areas for the current student"""
+        user = request.user
+        if user.is_admin:
+            return Response({'detail': 'Solo estudiantes pueden ver recomendaciones.'}, status=403)
+
+        # Agrupar evaluaciones por categoría
+        categories = Category.objects.all()
+        data = []
+        for category in categories:
+            evals = Evaluation.objects.filter(user=user, category=category, is_completed=True)
+            total = evals.count()
+            avg_score = evals.aggregate(avg=Avg('score'))['avg'] or 0
+            passed = evals.filter(passed=True).count()
+            failed = evals.filter(passed=False).count()
+            if total > 0:
+                data.append({
+                    'category': category.name,
+                    'total_evaluations': total,
+                    'average_score': round(float(avg_score), 2),
+                    'passed': passed,
+                    'failed': failed,
+                    'needs_improvement': avg_score < 70
+                })
+
+        # Áreas débiles
+        weak_areas = [d['category'] for d in data if d['needs_improvement']]
+
+        # Recomendaciones simples
+        recommendations = []
+        if weak_areas:
+            for area in weak_areas:
+                recommendations.append(f"Revisa el material de la categoría '{area}' y realiza más prácticas.")
+        else:
+            recommendations.append("¡Excelente! No tienes áreas débiles identificadas. Sigue practicando para mantener tu nivel.")
+
+        return Response({
+            'progress': data,
+            'weak_areas': weak_areas,
+            'recommendations': recommendations
+        })
+
 class ResultViewSet(viewsets.ReadOnlyModelViewSet):
     """
     ViewSet for Result model (read-only)
